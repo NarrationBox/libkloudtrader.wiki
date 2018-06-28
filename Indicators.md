@@ -8,6 +8,6 @@ kloudtrader provides a various line of indicators which can be categorically div
  Simple moving average
 
 ``
-   sma(ticker,window,start_date,end_date)
+   simple_moving_average(ticker,window,start_date,end_date)
 ``
 
