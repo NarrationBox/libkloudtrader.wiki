@@ -1,5 +1,4 @@
-Crypto
-kloudtrader.crypto
-``python 
-support_exchanges()
+# Crypto
+### kloudtrader.crypto
+``python pport_exchanges()
 ``
